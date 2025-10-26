@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imperio Romano</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+        }
+        h3{
+            font-family: 'Times New Roman', serif;
+        }
+        p{
+            font-family: 'Times New Roman', serif;
+        }
+
+        .contenedorPrincipal {
+            background-color: #ea9999;
+            width: 100%;
+            height: auto;
+        }
+
+        .contenedorTitulo {
+            width: 100%;
+            display: flex;
+            justify-content: center; 
+            align-items: center;     
+            gap: 20px;
+            padding: 20px 0;
+            background-color: #ea9999;
+        }
+
+        .imagenColumna {
+            height: 150px;
+            mix-blend-mode: multiply;
+            filter: brightness(0.9) saturate(1.2);
+        }
+
+        .contenedorTitulo h2 {
+            font-family: 'Times New Roman', serif;
+            font-size: 2em;
+            color: #5b0000;
+            margin: 0;
+        }
+
+        .contenedorOrigen {
+            width: 100%;
+            background-image: url("https://manolvs.com/wp-content/uploads/2024/03/Mujeres-romanas.jpg");
+            background-size: cover;
+            background-position: center;
+            padding: 40px 0;
+        }
+
+        .contenedorTextoOrigen {
+            background-color: rgba(234, 153, 153, 0.8);
+            border-radius: 10px;
+            padding: 15px;
+            color: #3b0000;
+        }
+
+        .contenedorCultura {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 40px;
+            background-color: rgba(234, 153, 153, 0.8);
+            align-items: center;
+        }
+
+        .contenedorCultura h2 {
+            width: 100%;
+            text-align: center;
+            margin-bottom: 20px;
+            color: #5b0000;
+        }
+
+        .contenedorCultura img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .contenedorHistoria {
+            height: 40%;
+            background-image: url("https://media.traveler.es/photos/68b553b315957a0d6f4aecc8/16:9/w_2560%2Cc_limit/F9EHAG.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            padding: 50px;
+            color: #fff;
+
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .contenedorTextoHistoria {
+            background-color: rgba(234, 153, 153, 0.8);
+            padding: 20px;
+            border-radius: 10px;
+            width: 60%;
+            text-align: center;
+            
+        }
+        .contenedorTextoHistoria p {
+            color: #000000;
+        }
+        .contenedorTextoHistoria h3 {
+            color: #000;
+        }
+
+        .contenedorLengua {
+            height: 25%;
+            background-color: #f7bcbc;
+            padding: 5%;
+            text-align: center;
+            background-image: url(Imagenes/Captura\ de\ pantalla\ 2025-10-25\ 134259.png);
+            opacity: .5;
+            background-size: cover;
+            background-position: center;
+
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .contenedorLengua h3 {
+            color: #000;
+            margin-bottom: 15px;
+        }
+        .contenedorTextoLengua{
+            width: 35%;
+            background-color: #fff;
+            margin-top: 3%;
+            opacity: 1;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="contenedorPrincipal">
+        <!-- Título -->
+        <div class="contenedorTitulo">
+            <img class="imagenColumna" src="Imagenes/istockphoto-1509177627-612x612.jpg" alt="Columna romana izquierda">
+            <h2>Imperio Romano</h2>
+            <img class="imagenColumna" src="Imagenes/istockphoto-1509177627-612x612.jpg" alt="Columna romana derecha">
+        </div>
+
+        <!-- Origen -->
+        <div class="contenedorOrigen text-center">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-4 mb-3 mb-md-0">
+                        <img src="Imagenes/Captura de pantalla 2025-10-25 134358.png" alt="Origen" class="img-fluid rounded">
+                    </div>
+                    <div class="col-md-8 contenedorTextoOrigen">
+                        <h3>Origen</h3>
+                        <p>El Imperio Romano surgió después del final de la República Romana, cuando Octavio Augusto se proclamó primer emperador en el año 27 a.C. Roma, que había comenzado como una pequeña aldea fundada —según la leyenda— por Rómulo y Remo en el año 753 a.C., se convirtió en una de las civilizaciones más poderosas de la historia. Su expansión abarcó gran parte de Europa, el norte de África y Asia Menor.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cultura -->
+        <div class="contenedorCultura">
+            <h2>Cultura</h2>
+            <div class="col-md-8" style="width: 45%; margin-left: 10%; margin-right: 5%;">
+                <p>La cultura romana fue una combinación de tradiciones latinas, griegas y etruscas. Se destacó por su arquitectura monumental (como el Coliseo y los acueductos), su derecho civil —base de muchos sistemas legales actuales— y su arte realista. Los romanos valoraban la educación, la ciudadanía y la organización social. Además, la religión romana era politeísta, aunque con el tiempo adoptaron el cristianismo, que se convirtió en religión oficial del Imperio.</p>
+            </div>
+            <div class="col-md-4">
+                <img src="https://tourismmedia.italia.it/is/image/mitur/20220104090828-colosseo-intero-roma-lazio-shutterstock-1901927272-2?wid=850&hei=500&fit=constrain,1&fmt=webp" alt="Coliseo">
+            </div>
+        </div>
+
+        <!-- Historia -->
+        <div class="contenedorHistoria">
+            <div class="contenedorTextoHistoria">
+                <h3>Historia</h3>
+                <p>La historia del Imperio Romano abarca más de mil años de evolución política, militar y cultural. Desde su fundación legendaria hasta su caída en el año 476 d.C., Roma fue el centro de una vasta civilización que dejó una huella imborrable en el mundo occidental. Su legado perdura en la arquitectura, la ley, la lengua y la organización social.</p>
+            </div>
+        </div>
+
+        <!-- Lengua -->
+        <div class="contenedorLengua  ">
+            <div class="contenedorTextoLengua">
+                <h3>Lengua</h3>
+            </div>
+            <div class="contenedorTextoLengua">
+                <p>La lengua oficial fue el latín, que se utilizaba en la administración, la literatura y la educación. Con el paso del tiempo, el latín dio origen a las lenguas romances, como el español, francés, italiano, portugués y rumano. Su influencia también se conserva en la terminología científica, jurídica y religiosa.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
